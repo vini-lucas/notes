@@ -1,4 +1,4 @@
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/8679c487-4083-4dfd-b94e-16b871421b9c" />Ligar servidor
+Ligar servidor
 ```
 sudo mariadb
 ```
