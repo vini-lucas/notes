@@ -27,3 +27,8 @@ Mostrar detalhes das colunas de determinada tabela
 ```
 SHOW COLUMNS FROM nome_da_tabela;
 ```
+
+Alterar alguma coisa na ESTRUTURA da tabela, como por ex. adicionar uma coluna (usa-se AFTER para inserir a coluna depois de alguma coluna X escolhida)
+```
+ALTER TABLE nome_da_tabela ADD COLUMN nome_da_coluna VARCHAR(45) NOT NULL AFTER cpf;
+```
